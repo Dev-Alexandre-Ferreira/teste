@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.titulo {
+  font-family:
+    'Roboto', Helvetica, sans-serif; /* Escolhe a fonte que vai ser utilizada  */
+  font-size: 2rem; /* Define o tamanho da font */
+  font-weight: 500; /* Define a expessura da font */
+  background-color: rgba(255,145,87,1); /* Define a cor de fundo do elemento*/
+  color: blueviolet; /* Define a cor do elemento */
+  text-align: center; /* Alinha meu texto na horizontal */
+  letter-spacing: 50px; /* espaçamento entre as letras */
+}
+
+.texto {
+  line-height: 2; /* Define a altura da linha  */
+}

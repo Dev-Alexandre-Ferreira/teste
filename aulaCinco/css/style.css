@@ -1,0 +1,21 @@
+.container {
+  display: flex; /* define o meu elemento flexivel */
+  flex-direction: row;
+  flex-wrap: wrap;
+  flex-flow: row wrap; /* atalho para flex-direction e flex-wrap */
+  justify-content: center;
+  align-content: center;
+  height: 800px;
+  padding: 20px;
+  background-color: dodgerblue;
+}
+
+.container div {
+  padding: 20px;
+  font-size: 1.875rem;
+  background-color: grey;
+  margin: 20px;
+  text-align: center;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}

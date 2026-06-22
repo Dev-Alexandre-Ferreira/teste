@@ -1,0 +1,21 @@
+* {
+  margin: 0px;
+}
+
+.box {
+  border: 2px solid red;
+  padding: 50px;
+  margin: 50px;
+}
+
+.titulo {
+  border: 2px solid green;
+  padding: 50px 40px ;
+  margin: 50px 40px 30px 20px;
+  margin: top right bottom left;
+}
+
+.texto {
+  border: 2px solid blue;
+  padding: 20px;
+}

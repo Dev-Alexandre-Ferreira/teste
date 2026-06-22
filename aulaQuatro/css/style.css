@@ -1,0 +1,40 @@
+body {
+  margin: 0px;
+  height: 2000px;
+}
+
+.cor1 {
+  border: 4px solid red;
+  /*  position: relative;  ele posiciona o meu elemento, tendo como referência sua posição inicial*/
+  /* z-index: ;  O Z-index muda a profundidade do meu elemento */
+  /* position: fixed;   fixa meu elemento na tela e sobrepoe os outros elementos */
+  width: 100%;
+}
+
+.cor2 {
+  border: 4px solid purple;
+  /* position: sticky; igual o fixed porem espera uma certa distância para executar */
+  top: 0;
+}
+
+.cor3 {
+  border: 4px solid green;
+}
+.cor4 {
+  border: 4px solid black;
+}
+
+.box {
+  border: 4px solid red;
+  height: 500px;
+  position: relative;
+  margin-top: 1000px;
+}
+
+.elemento {
+  width: 100px;
+  height: 100px;
+  top: 200px;
+  background-color: green;
+  position: absolute; /* Ele depende de um ancestral relativo, para ter como base pro seu posicionamento */
+}
